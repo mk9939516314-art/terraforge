@@ -9,7 +9,9 @@ ABIS = {"arm64-v8a": ("aarch64-linux-android", "aarch64-linux-android28"),
         "armeabi-v7a": ("armv7-linux-androideabi", "armv7a-linux-androideabi28"),
         "x86_64": ("x86_64-linux-android", "x86_64-linux-android28")}
 def run(*a, **k): return subprocess.run(a, check=True, **k)
+MATH = re.compile(r"^(a?(sin|cos|tan)h?|atan2|sincos|exp(2|m1)?|log(2|10|1p)?|pow|cbrt|hypot|fmod|fdim|fma|fmin|fmax|floor|ceil|round|roundeven|trunc|rint|sqrt|ldexp|[lt]gamma(_r)?|erfc?)f?$")
 def lib_of(s):
+    if MATH.match(s): return "m"
     if s.startswith(("ANative", "ALooper", "AInput", "AConfig", "AAsset", "AMotion")): return "android"
     if s.startswith("__android_log"): return "log"
     if s in ("dlopen", "dlsym", "dlclose", "dlerror", "dladdr", "dl_iterate_phdr"): return "dl"
@@ -47,7 +49,7 @@ for abi, (target, triple) in ABIS.items():
     (OUT / "lib" / abi).mkdir(parents=True)
     shutil.copy(ROOT / "android/rust/target" / target / "release/libterraforge.so", OUT / "lib" / abi)
 manifest = (ROOT / "android/app/src/main/AndroidManifest.xml").read_text()
-manifest = manifest.replace('<manifest ', '<manifest package="com.terraforge.game" android:versionCode="2" android:versionName="0.2" ').replace(
+manifest = manifest.replace('<manifest ', '<manifest package="com.terraforge.game" android:versionCode="3" android:versionName="0.3" ').replace(
     '<application ', '<uses-sdk android:minSdkVersion="28" android:targetSdkVersion="36"/>\n    <application android:extractNativeLibs="true" ')
 manifest = manifest.replace(' android:version="0x401000"', '')
 (OUT / "AndroidManifest.xml").write_text(manifest)
