@@ -8,6 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y glslang-tools mesa-vulkan-drivers libvulkan1
+      - run: rustup default 1.95.0 && rustup component add clippy rustfmt
       - run: |
           set -o pipefail
           (cargo fmt --check && cargo clippy --all-targets -- -D warnings && cargo test) 2>&1 | tee /tmp/t.log || { echo "::error::$(grep -E -A6 '^error|panicked|FAILED' /tmp/t.log | head -30 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"; exit 1; }
