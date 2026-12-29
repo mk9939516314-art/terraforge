@@ -1,0 +1,6 @@
+FAIL old-0.2-launch
+PASS launch
+PASS look
+PASS move
+PASS reopen
+PASS rotate

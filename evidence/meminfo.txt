@@ -1,0 +1,30 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 172404 Realtime: 172404
+
+** MEMINFO in pid 4407 [com.terraforge.game] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    18303    18272        0        4    21156    30464    24138     1396
+  Dalvik Heap      526      424        0        0     8468     4280     2140     2140
+ Dalvik Other      544      536        0        0     1264                           
+        Stack      408      408        0        0      416                           
+       Ashmem        7        0        0        0      540                           
+    Other dev       10        4        4        0      240                           
+     .so mmap     3413      276     2132        2    31904                           
+    .jar mmap      854        0       88        0    25112                           
+    .apk mmap      114        0        0        0     1852                           
+    .ttf mmap       54        0        0        0      380                           
+    .dex mmap        6        0        0        0      532                           
+    .oat mmap      381        0        0        0    12128                           
+    .art mmap      756      420        0       27    25000                           
+   Other mmap       13        8        0        0      836                           
+      Unknown      458      456        0        0      900                           
+        TOTAL    25880    20804     2224       33   130728    34744    26278     3536
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:      844                          33468
+         Native Heap:    18272                          21156
+                Code:     2512                          71940
