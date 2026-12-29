@@ -1,0 +1,10 @@
+[package]
+name = "terraforge"
+version = "0.1.0"
+edition = "2021"
+[lib]
+crate-type = ["cdylib"]
+[dependencies]
+ash = "=0.38.0"
+android-activity = { version = "=0.6.0", features = ["native-activity"] }
+terraforge-render = { path = "../../crates/render" }
