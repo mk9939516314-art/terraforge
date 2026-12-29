@@ -1,8 +1,7 @@
 #version 450
+layout(push_constant) uniform P { mat4 mvp; };
+layout(location = 0) in vec3 pos;
+layout(location = 1) in vec3 col;
 layout(location = 0) out vec3 color;
-void main() {
-    vec2 p[3] = vec2[](vec2(0.0, -0.6), vec2(0.6, 0.6), vec2(-0.6, 0.6));
-    vec3 c[3] = vec3[](vec3(0.34, 0.58, 0.28), vec3(0.2, 0.42, 0.69), vec3(0.84, 0.77, 0.56));
-    gl_Position = vec4(p[gl_VertexIndex], 0.0, 1.0);
-    color = c[gl_VertexIndex];
-}
+layout(location = 1) out vec3 world;
+void main() { gl_Position = mvp * vec4(pos, 1.0); color = col; world = pos; }

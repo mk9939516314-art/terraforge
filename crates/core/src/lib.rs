@@ -1,5 +1,7 @@
 //! Deterministic seeded terrain height (integer-only, identical on every ABI).
 
+pub mod world;
+
 fn hash(seed: u64, x: i64, z: i64) -> u64 {
     let mut h = seed ^ (x as u64).wrapping_mul(0x9E37_79B9_7F4A_7C15);
     h ^= (z as u64).wrapping_mul(0xC2B2_AE3D_27D4_EB4F);

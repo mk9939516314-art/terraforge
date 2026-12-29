@@ -32,8 +32,13 @@ name = "terraforge"
 version = "0.1.0"
 dependencies = [
  "ash",
+ "terraforge-core",
  "terraforge-render",
 ]
+
+[[package]]
+name = "terraforge-core"
+version = "0.1.0"
 
 [[package]]
 name = "terraforge-render"

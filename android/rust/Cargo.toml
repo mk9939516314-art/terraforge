@@ -6,6 +6,7 @@ edition = "2021"
 crate-type = ["cdylib"]
 [dependencies]
 ash = "=0.38.0"
+terraforge-core = { path = "../../crates/core" }
 terraforge-render = { path = "../../crates/render" }
 [profile.release]
 panic = "abort"
