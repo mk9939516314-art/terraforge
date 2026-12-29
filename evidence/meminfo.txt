@@ -1,0 +1,30 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 166088 Realtime: 166088
+
+** MEMINFO in pid 4560 [com.terraforge.game] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    18817    18796        4       24    19896    30464    24470     1591
+  Dalvik Heap      550      524       12       87     1620     4300     2150     2150
+ Dalvik Other      541      540        0        3      812                           
+        Stack      412      412        0        0      420                           
+       Ashmem        7        0        0        0      540                           
+    Other dev       13        4        8        0      244                           
+     .so mmap     4136      280     2828        5    30248                           
+    .jar mmap      995        0      124        0    25444                           
+    .apk mmap      122        0       20        0     1780                           
+    .ttf mmap       54        0        0        0      380                           
+    .dex mmap        6        0        0        0      524                           
+    .oat mmap      438        0        0        0    12424                           
+    .art mmap      779      428       56      101    19540                           
+   Other mmap       14        8        0        0      860                           
+      Unknown      462      460        0        0      820                           
+        TOTAL    27566    21452     3052      220   115552    34764    26620     3741
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:     1008                          21160
+         Native Heap:    18796                          19896
+                Code:     3268                          70828
