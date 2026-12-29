@@ -2,3 +2,5 @@ target/
 jniLibs/
 build/
 .gradle/
+dist/
+*.jks

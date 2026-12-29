@@ -6,5 +6,7 @@ edition = "2021"
 crate-type = ["cdylib"]
 [dependencies]
 ash = "=0.38.0"
-android-activity = { version = "=0.6.0", features = ["native-activity"] }
 terraforge-render = { path = "../../crates/render" }
+[profile.release]
+panic = "abort"
+strip = true

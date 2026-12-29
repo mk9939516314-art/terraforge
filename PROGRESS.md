@@ -1,5 +1,5 @@
 # Progress
-Done: cargo workspace (core terrain height), texture generator, DESIGN, FEATURES (0/80), CI file (not yet run).
-In progress: milestone 1 (FEATURES split), milestone 2 (APK build not yet run; needs GitHub Actions).
-Next: get CI green, install APK on phone, then milestone 3.
-Resume: cargo test; python3 tools/textures.py
+Done: core terrain height; 6 textures; triangle renderer (software Vulkan, 0 validation errors); signed 3-ABI APK via tools/build_apk.py.
+Unverified: APK has never run on Android (no emulator here; Actions blocked by account billing).
+Next: phone test of the triangle, then milestone 3 (chunks, camera, touch).
+Resume: python3 tools/build_apk.py (needs Rust Android std from conda-forge, lld, aapt2, KEYSTORE/KSPASS).
