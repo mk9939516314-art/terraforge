@@ -158,7 +158,6 @@ impl Renderer {
         };
         let vs = module(include_bytes!(concat!(env!("OUT_DIR"), "/tri.vert.spv")))?;
         let fs = module(include_bytes!(concat!(env!("OUT_DIR"), "/tri.frag.spv")))?;
-        let main = CStr::from_bytes_with_nul(b"main\0").unwrap();
         let stages = [
             (vk::ShaderStageFlags::VERTEX, vs),
             (vk::ShaderStageFlags::FRAGMENT, fs),
