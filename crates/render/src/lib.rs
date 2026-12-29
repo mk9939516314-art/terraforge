@@ -166,7 +166,7 @@ impl Renderer {
             vk::PipelineShaderStageCreateInfo::default()
                 .stage(s)
                 .module(m)
-                .name(main)
+                .name(c"main")
         });
         let input = vk::PipelineVertexInputStateCreateInfo::default();
         let assembly = vk::PipelineInputAssemblyStateCreateInfo::default()

@@ -47,7 +47,7 @@ fn render_loop(window: usize) {
             }
             .ok();
         }
-        if renderer.as_mut().map_or(true, |r| r.draw().is_err()) {
+        if renderer.as_mut().is_none_or(|r| r.draw().is_err()) {
             renderer = None;
             sleep(Duration::from_millis(100));
         }
