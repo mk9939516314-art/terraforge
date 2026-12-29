@@ -1,0 +1,30 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 176178 Realtime: 176178
+
+** MEMINFO in pid 4352 [com.terraforge.game] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    18385    18360        0       25    19528    30464    24262     1405
+  Dalvik Heap      436      420        4       89     1324     4312     2156     2156
+ Dalvik Other      536      536        0        2      828                           
+        Stack      408      408        0        0      412                           
+       Ashmem        7        0        0        0      540                           
+    Other dev       10        4        4        0      240                           
+     .so mmap     4477      276     2792        5    30868                           
+    .jar mmap      870        0      144        0    25136                           
+    .apk mmap      159        0       60        0     1872                           
+    .ttf mmap       54        0        0        0      380                           
+    .dex mmap        4        0        0        0      468                           
+    .oat mmap      390        0        0        0    12368                           
+    .art mmap      756      420       48      105    19256                           
+   Other mmap       14        8        0        0      948                           
+      Unknown      454      452        0        0      824                           
+        TOTAL    27186    20884     3052      226   114992    34776    26418     3561
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:      888                          20580
+         Native Heap:    18360                          19528
+                Code:     3288                          71116
